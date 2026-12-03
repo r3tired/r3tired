@@ -4,7 +4,7 @@
 
 **Fullstack d-dev** · I kno-know a lot of languages (probably)
 
-![status](https://img.shields.io/badge/status-relaxin'-3DD6C3?style=for-the-badge&labelColor=0E1116)
+![status](https://img.shields.io/badge/status-codin'-3DD6C3?style=for-the-badge&labelColor=0E1116)
 ![focus](https://img.shields.io/badge/now_building-Trace-A78BFA?style=for-the-badge&labelColor=0E1116)
 ![mood](https://img.shields.io/badge/mood-nya~-F2B84B?style=for-the-badge&labelColor=0E1116)
 
