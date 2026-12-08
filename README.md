@@ -108,6 +108,8 @@ A client-side passive OSINT tool for discovering and visualizing relationships b
 
 <div align="center">
 
+<img width="720" height="720" alt="" src="https://github.com/user-attachments/assets/83e81139-dc97-4f65-9209-281bd2f92d6a" />
+
 *Thanks for visiting my profile.*
 
 </div>
